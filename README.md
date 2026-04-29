@@ -124,5 +124,5 @@ devops-starter-kit/
 ---
 
 <div align="center">
-  <sub>Built by Mayank Mewari · <a href="https://linkedin.com/in/your-profile">LinkedIn</a></sub>
+  <sub>Built by Mayank Mewari · <a href="https://www.linkedin.com/in/mayank-mewari/">LinkedIn</a></sub>
 </div>
